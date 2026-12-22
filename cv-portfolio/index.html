@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV – Youssef Ben Abdelaziz</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="brand" href="#accueil">Youssef Ben Abdelaziz</a>
+      <ul class="nav-links">
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#experiences">Expériences</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Basculer entre mode clair et sombre">◐</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <img src="images/photo.svg" alt="Portrait de Youssef Ben Abdelaziz" width="170" height="170">
+      <div>
+        <h1>Youssef Ben Abdelaziz</h1>
+        <p class="role">Étudiant en Licence Business Computing – E-BUS G1</p>
+        <p>Je me forme à l'intersection du numérique et de la gestion : modélisation de bases de données, SQL, finance d'entreprise et création de sites web. Je cherche un stage pour appliquer ces compétences.</p>
+      </div>
+    </section>
+
+    <section id="formation">
+      <h2>Formation</h2>
+      <article class="item">
+        <h3>Licence en Business Computing – École Supérieure de l'Économie Numérique (ESEN)</h3>
+        <p class="date">En cours – E-BUS G1</p>
+        <p>Informatique de gestion, bases de données et modélisation, gestion financière, programmation web.</p>
+      </article>
+    </section>
+
+    <section id="experiences">
+      <h2>Expériences et stages</h2>
+      <article class="item">
+        <h3>Stage à venir</h3>
+        <p class="date">Recherche en cours</p>
+        <p>Pas encore d'expérience en entreprise : je recherche un stage d'été en informatique de gestion ou en finance.</p>
+      </article>
+    </section>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <ul class="skills">
+        <li><span>HTML5</span><div class="bar"><span class="fill" data-level="85"></span></div></li>
+        <li><span>CSS3</span><div class="bar"><span class="fill" data-level="75"></span></div></li>
+        <li><span>SQL et modélisation</span><div class="bar"><span class="fill" data-level="70"></span></div></li>
+        <li><span>Gestion financière</span><div class="bar"><span class="fill" data-level="65"></span></div></li>
+      </ul>
+    </section>
+
+    <section id="projets">
+      <h2>Projets</h2>
+      <div class="grid">
+        <article class="item"><h3>Restaurant Dar Zitouna</h3><p>Site vitrine avec menu responsive.</p><a href="../restaurant/index.html">Voir le projet</a></article>
+        <article class="item"><h3>To-Do List</h3><p>Gestion de tâches sauvegardée dans le navigateur.</p><a href="../todo-list/index.html">Voir le projet</a></article>
+        <article class="item"><h3>Convertisseur d'unités</h3><p>Longueur, masse et température.</p><a href="../convertisseur/index.html">Voir le projet</a></article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contact-form" novalidate>
+        <label for="nom">Nom</label>
+        <input id="nom" name="nom" type="text" autocomplete="name">
+        <p class="error" id="nom-error" aria-live="polite"></p>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email">
+        <p class="error" id="email-error" aria-live="polite"></p>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+        <p class="error" id="message-error" aria-live="polite"></p>
+        <button type="submit">Envoyer le message</button>
+        <p id="form-status" class="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>© 2026 Youssef Ben Abdelaziz – ESEN La Manouba</p></footer>
+  <button id="back-to-top" class="icon-btn" type="button" aria-label="Retour en haut de la page" hidden>↑</button>
+</body>
+</html>

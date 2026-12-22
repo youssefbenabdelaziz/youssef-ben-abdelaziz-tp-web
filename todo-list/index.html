@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Mes tâches</h1>
+      <p id="counter" aria-live="polite"></p>
+    </header>
+    <form id="task-form" novalidate>
+      <label for="task-input" class="sr-only">Nouvelle tâche</label>
+      <input id="task-input" type="text" placeholder="Que faut-il faire ?" autocomplete="off">
+      <button type="submit">Ajouter</button>
+    </form>
+    <p id="form-error" class="error" role="alert"></p>
+    <nav class="filters" aria-label="Filtres">
+      <button type="button" data-filter="all" class="active">Toutes</button>
+      <button type="button" data-filter="active">Actives</button>
+      <button type="button" data-filter="done">Terminées</button>
+    </nav>
+    <ul id="task-list"></ul>
+    <p id="empty" class="empty">Aucune tâche ici. Ajoutez-en une ci-dessus.</p>
+  </main>
+</body>
+</html>

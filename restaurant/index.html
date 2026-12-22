@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dar Zitouna – Cuisine tunisienne</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#accueil">Dar Zitouna</a>
+    <button id="menu-toggle" class="burger" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">☰</button>
+    <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#carte">La carte</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#reservation">Réserver</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <h1>La cuisine de nos grands-mères, à Tunis</h1>
+      <p>Couscous roulé à la main, brik croustillant et huile d'olive du Cap Bon.</p>
+      <a class="btn" href="#reservation">Réserver une table</a>
+    </section>
+
+    <section id="carte" class="wrap">
+      <h2>La carte</h2>
+      <div class="dishes">
+        <article class="dish"><img src="images/couscous.svg" alt="Couscous à l'agneau" width="320" height="200"><div><h3>Couscous à l'agneau</h3><p>Semoule fine, légumes de saison, harissa maison.</p><p class="price">22 DT</p></div></article>
+        <article class="dish"><img src="images/brik.svg" alt="Brik à l'œuf" width="320" height="200"><div><h3>Brik à l'œuf</h3><p>Feuille de malsouka, thon, câpres, persil.</p><p class="price">6 DT</p></div></article>
+        <article class="dish"><img src="images/lablabi.svg" alt="Bol de lablabi" width="320" height="200"><div><h3>Lablabi</h3><p>Soupe de pois chiches, cumin, pain sec.</p><p class="price">7 DT</p></div></article>
+        <article class="dish"><img src="images/ojja.svg" alt="Ojja aux merguez" width="320" height="200"><div><h3>Ojja merguez</h3><p>Œufs pochés dans une sauce tomate pimentée.</p><p class="price">14 DT</p></div></article>
+        <article class="dish"><img src="images/salade.svg" alt="Salade méchouia" width="320" height="200"><div><h3>Salade méchouia</h3><p>Poivrons et tomates grillés, huile d'olive.</p><p class="price">8 DT</p></div></article>
+        <article class="dish"><img src="images/makroud.svg" alt="Makroud aux dattes" width="320" height="200"><div><h3>Makroud</h3><p>Semoule, dattes, miel, servi avec un thé à la menthe.</p><p class="price">4 DT</p></div></article>
+      </div>
+    </section>
+
+    <section id="apropos" class="wrap">
+      <h2>À propos</h2>
+      <p>Dar Zitouna est une maison de famille devenue restaurant. Nos recettes passent de mère en fille et nos produits viennent de petits producteurs tunisiens.</p>
+    </section>
+
+    <section id="reservation" class="wrap">
+      <h2>Réserver une table</h2>
+      <form id="booking-form" novalidate>
+        <label for="nom">Nom</label>
+        <input id="nom" name="nom" type="text" autocomplete="name">
+        <p class="error" id="nom-error" aria-live="polite"></p>
+        <label for="date">Date</label>
+        <input id="date" name="date" type="date">
+        <p class="error" id="date-error" aria-live="polite"></p>
+        <label for="personnes">Nombre de personnes</label>
+        <input id="personnes" name="personnes" type="number" min="1" max="20" value="2">
+        <p class="error" id="personnes-error" aria-live="polite"></p>
+        <button class="btn" type="submit">Confirmer la réservation</button>
+        <p id="booking-status" class="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <section>
+      <h2>Horaires</h2>
+      <p>Mardi – Dimanche : 12h – 15h et 19h – 23h<br>Fermé le lundi</p>
+    </section>
+    <section>
+      <h2>Coordonnées</h2>
+      <address>12 rue de la Médina, Tunis<br>+216 00 000 000<br>contact@darzitouna.tn</address>
+    </section>
+  </footer>
+</body>
+</html>

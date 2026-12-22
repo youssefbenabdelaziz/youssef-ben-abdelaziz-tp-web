@@ -1,0 +1,25 @@
+:root { --bg: #2b1b4d; --panel: #3b2870; --text: #fff4e6; --orange: #ff9f45; --win: #6fe3a2; --lose: #ff7f8f; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; padding: 1.5rem 1rem; background: var(--bg); color: var(--text); font-family: "Trebuchet MS", system-ui, sans-serif; }
+.game { width: min(100%, 36rem); margin: 0 auto; text-align: center; }
+h1 { margin-bottom: .2rem; }
+.goal { margin-top: 0; opacity: .8; }
+.scoreboard { display: flex; justify-content: center; gap: 1rem; }
+.scoreboard p { flex: 1; margin: 0; padding: .8rem; background: var(--panel); border-radius: .6rem; }
+.scoreboard span { display: block; opacity: .8; }
+.scoreboard strong { font-size: 2.4rem; }
+.message { min-height: 3rem; font-size: 1.2rem; font-weight: 700; }
+.message.win { color: var(--win); }
+.message.lose { color: var(--lose); }
+.message.pop { animation: pop .4s ease; }
+@keyframes pop { 0% { transform: scale(.85); } 60% { transform: scale(1.1); } 100% { transform: scale(1); } }
+.choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; }
+.choices button { display: grid; gap: .3rem; padding: 1rem .5rem; font: inherit; font-weight: 700; color: var(--text); background: var(--panel); border: 2px solid var(--orange); border-radius: .8rem; cursor: pointer; transition: transform .15s, background .15s; }
+.choices button span { font-size: 2.6rem; }
+.choices button:hover:not(:disabled) { transform: translateY(-4px); background: #4a3490; }
+.choices button:disabled { opacity: .4; cursor: not-allowed; }
+.reset { margin: 1.5rem 0; padding: .7rem 2rem; font: inherit; font-weight: 700; background: var(--orange); color: #3a1f00; border: 0; border-radius: 2rem; cursor: pointer; }
+.history { list-style: none; padding: 0; margin: 0; text-align: left; }
+.history li { padding: .5rem .8rem; margin-bottom: .3rem; background: var(--panel); border-radius: .4rem; }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .message.pop { animation: none; } .choices button { transition: none; } }
