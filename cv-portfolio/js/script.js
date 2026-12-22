@@ -58,3 +58,16 @@ form.addEventListener("submit", (event) => {
   status.textContent = valid ? "Message prêt à être envoyé. Merci !" : "";
   if (valid) form.reset();
 });
+
+// ===== Lien actif dans la navigation selon la section visible =====
+const navLinks = document.querySelectorAll(".nav-links a");
+const sectionObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      navLinks.forEach((link) =>
+        link.classList.toggle("active", link.getAttribute("href") === "#" + entry.target.id)
+      );
+    }
+  });
+}, { rootMargin: "-40% 0px -55% 0px" });
+document.querySelectorAll("main section[id]").forEach((section) => sectionObserver.observe(section));
